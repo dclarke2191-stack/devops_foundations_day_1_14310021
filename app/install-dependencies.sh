@@ -14,4 +14,4 @@ mise install node
 mise use node
 
 # Use NPM to install the app's dependencies
-npm ci --omit=dev
+npm ci --omit=devgit cimmi
